@@ -1,0 +1,1 @@
+# Sistema-Consultas-Typescript-Mobile
